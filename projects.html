@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Bekka Construction</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <h1>Bekka Construction</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="dashboard.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="projects.html" class="nav-link active">Projects</a></li>
+                <li><button onclick="logout()" class="logout-btn">Sign Out</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Projects Hero -->
+        <section class="projects-hero">
+            <div class="container">
+                <h1 class="page-title">Our Project Portfolio</h1>
+                <p class="page-subtitle">Explore our diverse range of construction projects showcasing engineering excellence, innovative design, and superior craftsmanship across buildings, roads, and bridges.</p>
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <span class="stat-number">200+</span>
+                        <span class="stat-label">Projects Completed</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="stat-number">15+</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Client Satisfaction</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Filter Section -->
+        <section class="filter-section">
+            <div class="container">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="buildings">🏢 Buildings</button>
+                    <button class="filter-btn" data-filter="roads">🛣️ Roads</button>
+                    <button class="filter-btn" data-filter="bridges">🌉 Bridges</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Grid -->
+        <section class="projects-grid-section">
+            <div class="container">
+                <div class="projects-grid" id="projectsGrid">
+                    <!-- Building Projects -->
+                    <div class="project-card" data-category="buildings">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Commercial Plaza Complex">
+                        </div>
+                        <div class="project-content">
+                            <div class="project-type">Building</div>
+                            <h3 class="project-name">Commercial Plaza Complex</h3>
+                            <p class="project-description">Modern 15-story commercial complex with retail spaces, offices, and underground parking. Features sustainable design and advanced HVAC systems.</p>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-category="buildings">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Residential Tower">
+                        </div>
+                        <div class="project-content">
+                            <div class="project-type">Building</div>
+                            <h3 class="project-name">Residential Tower</h3>
+                            <p class="project-description">Luxury 25-floor residential building with 200 units, featuring modern amenities, green spaces, and earthquake-resistant design.</p>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-category="buildings">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1565008447742-97f6f38c985c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Industrial Warehouse">
+                        </div>
+                        <div class="project-content">
+                            <div class="project-type">Building</div>
+                            <h3 class="project-name">Industrial Warehouse</h3>
+                            <p class="project-description">Large-scale industrial facility with 50,000 sq ft of storage space, loading docks, and advanced security systems.</p>
+                        </div>
+                    </div>
+
+                    <!-- Road Projects -->
+                    <div class="project-card" data-category="roads">
+                        <div class="project-image">
+                            <img src="e1.jpg" alt="Highway Construction Project">
+                        </div>
+                        <div class="project-content">
+                            <div class="project-type">Road</div>
+                            <h3 class="project-name">Highway Extension Project</h3>
+                            <p class="project-description">15-kilometer highway extension with 4 lanes, modern drainage systems, and LED lighting infrastructure.</p>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-category="roads">
+                        <div class="project-image">
+                            <img src="e2.avif" alt="Urban Boulevard Construction">
+                        </div>
+                        <div class="project-content">
+                            <div class="project-type">Road</div>
+                            <h3 class="project-name">Urban Boulevard</h3>
+                            <p class="project-description">City center boulevard reconstruction with pedestrian walkways, cycling lanes, and smart traffic management systems.</p>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-category="roads">
+                        <div class="project-image">
+                            <img src="e3.jfif" alt="Mountain Access Road Construction">
+                        </div>
+                        <div class="project-content">
+                            <div class="project-type">Road</div>
+                            <h3 class="project-name">Mountain Access Road</h3>
+                            <p class="project-description">Challenging mountain road construction with reinforced retaining walls and advanced slope stabilization techniques.</p>
+                        </div>
+                    </div>
+
+                    <!-- Bridge Projects -->
+                    <div class="project-card" data-category="bridges">
+                        <div class="project-image">
+                            <img src="e4.jpg" alt="River Crossing Bridge Construction">
+                        </div>
+                        <div class="project-content">
+                            <div class="project-type">Bridge</div>
+                            <h3 class="project-name">River Crossing Bridge</h3>
+                            <p class="project-description">Cable-stayed bridge spanning 800 meters across major river, designed for heavy traffic and extreme weather conditions.</p>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-category="bridges">
+                        <div class="project-image">
+                            <img src="e5.jfif" alt="Pedestrian Overpass Construction">
+                        </div>
+                        <div class="project-content">
+                            <div class="project-type">Bridge</div>
+                            <h3 class="project-name">Pedestrian Overpass</h3>
+                            <p class="project-description">Modern pedestrian bridge with glass panels and LED lighting, connecting two major shopping districts safely.</p>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-category="bridges">
+                        <div class="project-image">
+                            <img src="e6.jfif" alt="Highway Interchange Construction">
+                        </div>
+                        <div class="project-content">
+                            <div class="project-type">Bridge</div>
+                            <h3 class="project-name">Highway Interchange</h3>
+                            <p class="project-description">Complex multi-level interchange with 6 bridge structures, improving traffic flow at major highway junction.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="contact-section">
+            <div class="container">
+                <h2 class="section-title">Discuss Your Project</h2>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <strong>Phone:</strong> 0942714609
+                    </div>
+                    <div class="contact-item">
+                        <strong>Email:</strong> abeltesfaydm@gmail.com
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Bekka Construction</h3>
+                    <p>Building the future with precision, trust, and engineering excellence.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li>Commercial Buildings</li>
+                        <li>Highway Construction</li>
+                        <li>Bridge Engineering</li>
+                        <li>Infrastructure Development</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>📞 0942714609</p>
+                    <p>✉️ abeltesfaydm@gmail.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Bekka Construction. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Contact Button -->
+    <div class="floating-contact">
+        <a href="tel:0942714609" class="contact-float-btn">
+            <span class="contact-icon">📞</span>
+            <span class="contact-text">Call Now</span>
+        </a>
+    </div>
+
+    <script src="js/auth.js"></script>
+    <script src="js/projects.js"></script>
+</body>
+</html>
